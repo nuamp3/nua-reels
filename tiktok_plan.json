@@ -2558,5 +2558,29 @@
   "url": "https://raw.githubusercontent.com/nuamp3/nua-reels/dce457f88628cac5123830d649077937911ad2ee/day/DAY11c_V6.mp4",
   "fallback_url": "https://raw.githubusercontent.com/nuamp3/nua-reels/dce457f88628cac5123830d649077937911ad2ee/day/DAY11c_V6.mp4",
   "caption": "day 11. an early christmas present for @martingarrix 🎁\n#martingarrix #progressivehouse #edm #musicproducer #christmas"
+ },
+ {
+  "due": "2026-12-25T14:05:00+01:00",
+  "id": "DAY-12a",
+  "format": "9:16",
+  "url": "https://raw.githubusercontent.com/nuamp3/nua-reels/44ba46fa542997df43a71eb4d8845a99c4d313b1/day/DAY12a_D1.mp4",
+  "fallback_url": "https://raw.githubusercontent.com/nuamp3/nua-reels/44ba46fa542997df43a71eb4d8845a99c4d313b1/day/DAY12a_D1.mp4",
+  "caption": "day 12. merry christmas @martingarrix 🎄\nnot stopping until he responds\n#martingarrix #progressivehouse #edm #musicproducer #christmas"
+ },
+ {
+  "due": "2026-12-25T19:05:00+01:00",
+  "id": "DAY-12b",
+  "format": "9:16",
+  "url": "https://raw.githubusercontent.com/nuamp3/nua-reels/44ba46fa542997df43a71eb4d8845a99c4d313b1/day/DAY12b_V2.mp4",
+  "fallback_url": "https://raw.githubusercontent.com/nuamp3/nua-reels/44ba46fa542997df43a71eb4d8845a99c4d313b1/day/DAY12b_V2.mp4",
+  "caption": "day 12. unwrapping this one for you @martingarrix 🎁\n#martingarrix #progressivehouse #edm #musicproducer #christmas"
+ },
+ {
+  "due": "2026-12-25T21:35:00+01:00",
+  "id": "DAY-12c",
+  "format": "9:16",
+  "url": "https://raw.githubusercontent.com/nuamp3/nua-reels/44ba46fa542997df43a71eb4d8845a99c4d313b1/day/DAY12c_V4.mp4",
+  "fallback_url": "https://raw.githubusercontent.com/nuamp3/nua-reels/44ba46fa542997df43a71eb4d8845a99c4d313b1/day/DAY12c_V4.mp4",
+  "caption": "day 12. twelve days of christmas, twelve days of this drop @martingarrix\n#martingarrix #progressivehouse #edm #musicproducer #christmas"
  }
 ]
